@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "app.netlify.quran_offline.webview", "sha256_cert_fingerprints": ["91:98:E5:A3:EC:00:64:F2:87:C9:73:1C:0A:5E:A5:9B:8B:13:C9:70:F1:18:69:51:5E:6A:C3:70:1F:66:7B:7C"]}}]
