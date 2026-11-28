@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="color-scheme" content="light"/>
-<title>أنيس — دعوة ختمة</title>
+<title>أنيس</title>
 <style>
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#f7f4ec,#e9f0e6);font-family:sans-serif;color:#0d4634}
 .card{background:#fffdf8;border:1px solid #e5ddc8;border-radius:22px;padding:28px 24px;max-width:340px;width:88%;text-align:center;box-shadow:0 8px 30px rgba(13,70,52,.08)}
@@ -18,16 +18,16 @@ a.btn{display:block;border-radius:16px;padding:13px;font-weight:800;font-size:14
 </head>
 <body>
 <div class="card">
-<h1>دعوة إلى ختمة في «أنيس» 🌿</h1>
-<div class="code" id="c"></div>
-<p id="t">عندك التطبيق؟ افتح الدعوة داخله مباشرة.</p>
-<a class="btn gold" id="open" href="#">فتح في تطبيق أنيس</a>
+<h1>أنيس 🌿</h1>
+<div class="code" id="c" style="display:none"></div>
+<p id="t">رفيقك اليومي مع القرآن: قراءة واستماع وحفظ وختمات جماعية.</p>
+<a class="btn gold" id="open" href="#" style="display:none">فتح في تطبيق أنيس</a>
 <a class="btn ghost" href="https://github.com/Anosha13/anes-app/releases/latest/download/anis.apk">تحميل التطبيق</a>
 </div>
 <script>
 var m=location.search.match(/khatma=([A-Za-z0-9]{4,10})/);
 var code=m?m[1].toUpperCase():null;
-if(code){document.getElementById("c").textContent=code;
+if(code){document.title="أنيس — دعوة ختمة";document.querySelector("h1").textContent="دعوة إلى ختمة في «أنيس» 🌿";document.getElementById("t").textContent="عندك التطبيق؟ افتح الدعوة داخله مباشرة.";document.getElementById("open").style.display="block";document.getElementById("c").style.display="inline-block";document.getElementById("c").textContent=code;
 document.getElementById("open").href="intent://anosha13.github.io/?khatma="+code+"#Intent;scheme=https;package=app.netlify.quran_offline.webview;end";}
 else{document.getElementById("c").style.display="none";
 document.querySelector("h1").textContent="أنيس 🌿";
